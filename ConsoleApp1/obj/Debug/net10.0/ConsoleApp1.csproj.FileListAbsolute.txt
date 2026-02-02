@@ -1,0 +1,14 @@
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+D:\Meet Tarpara'\Demo_Dotnet\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
